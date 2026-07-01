@@ -1,0 +1,433 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Huashan Hospital, Shanghai | SinoMedics</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+        .bento-inner-shadow {
+            box-shadow: inset 0 2px 4px rgba(33, 64, 129, 0.04);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "secondary-fixed": "#ffdad6",
+                      "on-error-container": "#93000a",
+                      "surface-container-highest": "#d9e2fb",
+                      "on-primary-fixed": "#001946",
+                      "on-surface": "#121b2d",
+                      "inverse-primary": "#b1c5ff",
+                      "tertiary-fixed": "#dee3eb",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-bright": "#f9f9ff",
+                      "on-tertiary-container": "#aab0b7",
+                      "error": "#ba1a1a",
+                      "error-container": "#ffdad6",
+                      "on-error": "#ffffff",
+                      "inverse-surface": "#273043",
+                      "on-primary-fixed-variant": "#264485",
+                      "surface-dim": "#d1daf2",
+                      "secondary-fixed-dim": "#ffb4ac",
+                      "inverse-on-surface": "#edf0ff",
+                      "on-primary": "#ffffff",
+                      "primary-container": "#214081",
+                      "on-background": "#121b2d",
+                      "tertiary-container": "#3e4349",
+                      "surface": "#f9f9ff",
+                      "surface-variant": "#d9e2fb",
+                      "outline-variant": "#c4c6d2",
+                      "on-tertiary-fixed-variant": "#42474e",
+                      "background": "#f9f9ff",
+                      "on-secondary-fixed": "#410003",
+                      "on-secondary-container": "#fffbff",
+                      "tertiary-fixed-dim": "#c2c7cf",
+                      "outline": "#747781",
+                      "on-primary-container": "#92aef7",
+                      "secondary": "#bb0015",
+                      "surface-container-high": "#e0e8ff",
+                      "on-secondary-fixed-variant": "#93000e",
+                      "surface-container": "#e8edff",
+                      "surface-container-low": "#f1f3ff",
+                      "on-surface-variant": "#444650",
+                      "on-tertiary": "#ffffff",
+                      "primary": "#002969",
+                      "surface-tint": "#405c9f",
+                      "on-secondary": "#ffffff",
+                      "tertiary": "#272d33",
+                      "primary-fixed-dim": "#b1c5ff",
+                      "on-tertiary-fixed": "#161c22",
+                      "secondary-container": "#e61924",
+                      "primary-fixed": "#dae2ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "grid_gutter": "24px",
+                      "bento_spacing": "20px",
+                      "section_gap_mobile": "64px",
+                      "container_padding": "32px",
+                      "section_gap_desktop": "120px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-lg": ["Inter"],
+                      "label-md": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "display-lg": ["Inter"],
+                      "display-lg-mobile": ["Inter"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-container/80 backdrop-blur-xl border-b border-white/20 shadow-sm">
+<nav class="flex justify-between items-center px-container_padding py-4 max-w-7xl mx-auto">
+<div class="font-display-lg-mobile text-display-lg-mobile tracking-tighter text-secondary dark:text-secondary-fixed">SinoMedics</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">About</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Services</a>
+<a class="font-label-md text-label-md text-primary font-bold border-b-2 border-primary transition-all duration-300" href="#">Hospitals</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Doctors</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Patient Stories</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-2 rounded-full font-label-md hover:opacity-90 active:scale-95 transition-all">
+                Book Appointment
+            </button>
+</nav>
+</header>
+<main class="mt-20">
+<!-- Hero Section -->
+<section class="relative w-full h-[614px] md:h-[716px] overflow-hidden">
+<img alt="Huashan Hospital Shanghai Exterior" class="w-full h-full object-cover" data-alt="A wide-angle, cinematic photograph of the Huashan Hospital in Shanghai during the golden hour. The architecture is a blend of modern glass skyscrapers and historic clinical wings, illuminated by warm sunset light reflecting off the glass facades. The scene is crisp and high-end, capturing the prestigious atmosphere of a world-class medical facility with lush green landscaping in the foreground. The global color palette features deep blues and clean whites." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuyKhSv2T7YI43E5gDlB2JQe_LaGd-e27TyusYUVwVGaMCVy5E4r8FUn7_g0X_Uq5-kbSs1-q2X_FoxzuJHl6MFiyp2Z2KPmsQN-Lf7Hl9dokUIyvheKMW3awRgW1G4qMXW2SEmlSvAn9EUVEJ-r03rIY5wsXtrK3nh6nUmEF6WMsBu8lfVTF0XIFToVwvG9YmEAGiaAu7UbOHgiee5SuPXFZRCEvfk4cK4u85mcwqs1uFIVJPT1Q3utng6UyXBCtWOKT0d_-xcUg">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full px-container_padding py-12 max-w-7xl mx-auto">
+<div class="flex flex-col gap-4 text-white">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-fixed">location_on</span>
+<span class="font-label-md text-label-md uppercase tracking-widest">Shanghai, China</span>
+</div>
+<h1 class="font-display-lg text-display-lg md:text-display-lg leading-none">Royallee Hospital</h1>
+<div class="flex flex-wrap gap-4 mt-4">
+<div class="flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-2 rounded-full border border-white/30">
+<span class="material-symbols-outlined text-secondary-fixed" style="font-variation-settings: &quot;FILL&quot; 1;">verified</span>
+<span class="text-xs font-bold uppercase">JCI Accredited</span>
+</div>
+<div class="flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-2 rounded-full border border-white/30">
+<span class="material-symbols-outlined text-secondary-fixed" style="font-variation-settings: &quot;FILL&quot; 1;">stars</span>
+<span class="text-xs font-bold uppercase">Class 3A Grade</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="max-w-7xl mx-auto px-container_padding py-section_gap_mobile md:py-16 flex flex-col md:grid md:grid-cols-12 gap-grid_gutter relative">
+<!-- Main Content Area -->
+<div class="md:col-span-8 space-y-section_gap_mobile">
+<!-- Overview Section -->
+<section id="overview">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Medical Excellence in the Heart of Shanghai</h2>
+<p class="text-body-lg text-on-surface-variant leading-relaxed">
+                        Founded in 1907, Huashan Hospital, affiliated with Fudan University, stands as one of China's most prestigious medical institutions. Renowned globally for its breakthroughs in neurological and dermatological care, the hospital integrates advanced research with compassionate clinical practice. Every year, Huashan serves thousands of international patients, offering specialized cross-border healthcare services supported by SinoMedics' premium facilitation.
+                    </p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-8">
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/30">
+<div class="text-primary font-display-lg-mobile text-display-lg-mobile mb-1">110+</div>
+<div class="text-label-md font-label-md text-on-surface-variant">Years Legacy</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/30">
+<div class="text-primary font-display-lg-mobile text-display-lg-mobile mb-1">40+</div>
+<div class="text-label-md font-label-md text-on-surface-variant">Specialties</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/30">
+<div class="text-primary font-display-lg-mobile text-display-lg-mobile mb-1">1.2M</div>
+<div class="text-label-md font-label-md text-on-surface-variant">Annual Outpatients</div>
+</div>
+<div class="bg-surface-container-low p-6 rounded-2xl border border-outline-variant/30">
+<div class="text-primary font-display-lg-mobile text-display-lg-mobile mb-1">500+</div>
+<div class="text-label-md font-label-md text-on-surface-variant">Expert Doctors</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Specialties -->
+<section id="specialties">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">World-Class Specialties</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-bento_spacing">
+<div class="md:col-span-2 bg-[#EEF3FB] p-8 rounded-3xl flex flex-col justify-between group hover:shadow-lg transition-all duration-500">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary mb-4">neurology</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Neurology &amp; Neurosurgery</h3>
+<p class="text-body-md text-on-surface-variant">Consistently ranked #1 in China. Leading center for complex brain surgeries, epilepsy, and neurodegenerative disorders using advanced robotic intervention.</p>
+</div>
+<div class="mt-6 flex items-center text-primary font-bold gap-2 cursor-pointer group-hover:translate-x-2 transition-transform">
+                                Explore Department <span class="material-symbols-outlined">arrow_forward</span>
+</div>
+</div>
+<div class="bg-surface-container-high p-8 rounded-3xl flex flex-col group hover:shadow-lg transition-all duration-500">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">dermatology</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Dermatology</h3>
+<p class="text-body-md text-on-surface-variant">Asia's largest skin disease diagnostic center with specialized laser therapy units.</p>
+</div>
+<div class="bg-surface-container-high p-8 rounded-3xl flex flex-col group hover:shadow-lg transition-all duration-500">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">bloodtype</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Endocrinology</h3>
+<p class="text-body-md text-on-surface-variant">Advanced metabolic research and treatment for thyroid and diabetic conditions.</p>
+</div>
+<div class="md:col-span-2 bg-[#EEF3FB] p-8 rounded-3xl flex flex-col md:flex-row gap-8 items-center group hover:shadow-lg transition-all duration-500">
+<div class="flex-1">
+<span class="material-symbols-outlined text-4xl text-primary mb-4">stabilization</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Rehabilitation Medicine</h3>
+<p class="text-body-md text-on-surface-variant">Post-operative care and physical therapy leveraging AI-driven robotic assistance for faster patient recovery.</p>
+</div>
+<div class="w-full md:w-48 h-32 bg-white/50 rounded-2xl flex items-center justify-center border border-white">
+<span class="material-symbols-outlined text-primary/20 text-6xl">precision_manufacturing</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Photo Gallery -->
+<section id="gallery">
+<div class="flex justify-between items-end mb-8">
+<h2 class="font-headline-lg text-headline-lg text-primary">Facility Tour</h2>
+<button class="text-primary font-label-md flex items-center gap-2">View All Photos <span class="material-symbols-outlined">grid_view</span></button>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 h-[400px] md:h-[500px]">
+<div class="col-span-2 row-span-2 rounded-3xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform duration-700" data-alt="A spacious, high-tech hospital lobby at Huashan Hospital featuring sleek white marble floors, floor-to-ceiling glass walls, and minimalist futuristic furniture. The space is filled with bright, natural daylight. The atmosphere is calm and clinical, rendered in a modern professional style with a palette of soft blues, whites, and chrome accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE-ma5PxiDD66ix2CuJrhpWetXVGLf0G2blrwU3-pr4XeVH0EkYVixnydYP3LSetzzKb5ZGpG11_LDWqM74iIl8DScgcXP12xIvqvZLwNfM0vl--ZeFpza_aiRInKbf7rzgAJ_ZOzX5HO-EdsaKm8olcUen9vN9aEDjaCigRf4VOgpatd5H5s1fKFAi5x9UntgMADi_NbGwux6noiKv6qnzUb6VjyQse2YDyIB6gFchicrvoyyko_IEWN-TqgYSvE9122Cobic-Q0">
+</div>
+<div class="rounded-3xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform duration-700" data-alt="An advanced neurosurgery operating room at Huashan Hospital. The scene is filled with state-of-the-art medical monitors, robotic surgical arms, and precision lighting. The color palette is cool blue and sterile white. The visual style is focused and technologically sophisticated, highlighting the hospital's status as a leader in neuro-scientific innovation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgoN5DlJWbPFX2NCYWYHJtXsJCh7bmHDvGGVFtKSn0dy-tJDf2zx3W_wfTY14Ub25SMZv3lEpYxPmNNG2jShZAUeKbbrEy7_HCHeYYpRe6JEBvr77xNUeCEgsRP9PRTpapSENexjmXZPScz_t_Mxtpl1qZrvguYhZ3FqTqUC9mQARh4C2urey4kdGvOFoWHVjHuQqU_WhMG848tUgPfTgBA4Sde_UVKNc95hR_Q2yojJqazpoj2ZEjYMMAaQEtpReRaLIpOJfUKlA">
+</div>
+<div class="rounded-3xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform duration-700" data-alt="A luxury VIP patient suite at Huashan Hospital, designed like a high-end hotel room. Large windows offer a view of the Shanghai skyline. The room features soft warm lighting, comfortable seating, and minimalist wooden accents, providing a peaceful and restorative environment. The overall aesthetic is empathetic, premium, and clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBliJnyAJMNQQn1qldkYmEQKIeVd5t5tem_8ioicks85UjqkWCi7VVWsq892nfax_rdohy4U7yohU_9jMn9hW4FRz7ep26LH33nXIdLlOSnhsP_hQIRc-8zAu1K2dC3ZcRjRm8-7WXhJuHiIEwMMHxlHK9CvrSSaNkzNjzu0wDFwaTTMyt6AHoef1kqga5z6Fc3gkryFow2PhAAwuwA6bpBSopDtxKUtKrmBkRLeYq_zh4-L4SIiwo592OosMis1JPPX0j2ECNGZ-I">
+</div>
+<div class="col-span-2 rounded-3xl overflow-hidden shadow-sm">
+<img class="w-full h-full object-cover hover:scale-110 transition-transform duration-700" data-alt="A modern medical diagnostic laboratory at Huashan Hospital with white, clean surfaces and scientists working with high-tech microscopes and automated testing machines. The lighting is bright and even, reinforcing the institutional precision. The style is professional and trustworthy, utilizing the brand's primary blue and white colors." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsGytGxLMUC4sCco4e4Mdj1nbKQN6PTkPrbiIAAXpge31dHsPy-PLBETxamfY_fDjssa44WRwISrM3HKFsy2Vgh6MDwMpFaq8Y65tj9kbAB2oO69ZT5QURB55U0G4ny3eKO9AbRr5mLAV89jPxmFKPy2AhfGp4q8tJk7yt1ahKg5kCe36zfMbYx8Sa2dmYOXZK5OhEsmytv8mT1YpDWJ4SKPMxselYsZ_r9ACZ4baCzcEaABFIjgAXKUQarkBLMXz36G9lShksUuQ">
+</div>
+</div>
+</section>
+<!-- Featured Doctors -->
+<section id="doctors">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-8">Meet the Specialists</h2>
+<div class="flex overflow-x-auto pb-8 gap-6 no-scrollbar">
+<!-- Doctor 1 -->
+<div class="min-w-[300px] bg-white rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/20 overflow-hidden">
+<div class="h-64 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover object-top" data-alt="A professional portrait of a senior male neurosurgeon in a clean white medical coat and a blue tie. He has a warm, confident expression. The background is a softly blurred modern hospital corridor with clean lines and blue accents. The lighting is soft and flattering, emphasizing authority and empathy in a modern clinical style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6Qk-iRlBjgYwLwTjLZdutDCPTJw2AtJo4GvMiCpR8uD_l3usRdwKns7kBY0g6k6fOFRgZiLFne44vedZi2c6ERlulfDQt-y4ZFICxTwk6LBrrt9KTt9pTefY7z9BvtpNYafXv82lDS04kQ21lnski25cPRk2aC8zeHoNoRWQndU2j4bOWnJmN58tB2mPMF_ELqvYRMq2XssJCmBW3bpcffkxye1OqzDVgDGFRurGpB2vB9G9cuA0BDGsK957QGSvTjIlvTPvDvnM">
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-headline-md text-primary">Dr. Liang Hu</h4>
+<p class="text-label-md text-secondary font-bold mb-3">Chief of Neurosurgery</p>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm mb-4">
+<span class="material-symbols-outlined text-sm">school</span> 25+ Years Experience
+                                </div>
+<button class="w-full py-3 rounded-xl border border-primary text-primary font-bold hover:bg-primary hover:text-white transition-colors">View Profile</button>
+</div>
+</div>
+<!-- Doctor 2 -->
+<div class="min-w-[300px] bg-white rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/20 overflow-hidden">
+<div class="h-64 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover object-top" data-alt="A professional portrait of a female neurologist in her late 40s wearing a white lab coat. She has a friendly, professional demeanor. The setting is a brightly lit, high-end consultation room with modern art on the wall and a clean blue-tinted atmosphere. The lighting is airy and high-key, creating a sense of transparency and care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsqrO_QIhJ2OfPlyZojb4cygIa_oSYSbRc-TJlF33w6gJC3kNwN4AW9F2lqMhAeyHrs4qrPPaWq5uEN1_jZbHbD7f9LBPSetJ1f3m-oLfZVyMpTvVmIRpDT2R-4m3y1wujvWV5FVCRnPWS0OHOjuyZ4duSdjihYXv4yxTCzWqX5qxHJb286AByfGFOO7LIpBbvgk8twYdHk_6hN-6cQAa4_LIzkyBqVoHVQAfpouIwn20t_YaPvZcguaa0j7Vff-LbdiorU84v8-k">
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-headline-md text-primary">Prof. Wei Zhang</h4>
+<p class="text-label-md text-secondary font-bold mb-3">Neurology Specialist</p>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm mb-4">
+<span class="material-symbols-outlined text-sm">workspace_premium</span> Harvard Medical Fellow
+                                </div>
+<button class="w-full py-3 rounded-xl border border-primary text-primary font-bold hover:bg-primary hover:text-white transition-colors">View Profile</button>
+</div>
+</div>
+<!-- Doctor 3 -->
+<div class="min-w-[300px] bg-white rounded-3xl shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/20 overflow-hidden">
+<div class="h-64 bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover object-top" data-alt="A professional portrait of a middle-aged male endocrinology specialist. He is standing in a brightly lit modern laboratory environment with stainless steel equipment and a subtle blue lighting glow. He wears a professional white coat and looks directly at the camera with a calm, reassuring smile. The visual style is high-production and clinical." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGGoy7j553HTaZATXXOa4BPs3pw2c5o5-P_KcUHH68bx1NizDPJalw8HUSo988kLTm9jA4BegI4uNgiPebkMgPGkN2rfFp-8m4nvjfBDE6hYlsRfylzYPERn9L4PBvw8k378qg7guj3qNpClWqmp8jlaoow2UrN6azB6XId_GkaMhYi8rxKV2T9w8rAyl8R8FxPEu81S_Y4gCA-FUeIWAZtqD5U8Z6GeoNNjWfA9R8FASv39UaZ3Bb8GkVkZHeEF380kbBEhAlPUI">
+</div>
+<div class="p-6">
+<h4 class="font-headline-md text-headline-md text-primary">Dr. Chen Feng</h4>
+<p class="text-label-md text-secondary font-bold mb-3">Endocrinology Head</p>
+<div class="flex items-center gap-2 text-on-surface-variant text-sm mb-4">
+<span class="material-symbols-outlined text-sm">language</span> International Patient Lead
+                                </div>
+<button class="w-full py-3 rounded-xl border border-primary text-primary font-bold hover:bg-primary hover:text-white transition-colors">View Profile</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Map Placeholder -->
+<section id="location">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Location</h2>
+<div class="w-full h-[400px] rounded-3xl overflow-hidden border border-outline-variant/30 relative">
+<div class="absolute inset-0 bg-surface-container-low flex items-center justify-center">
+<div class="text-center p-8">
+<span class="material-symbols-outlined text-6xl text-primary/40 mb-4">map</span>
+<p class="text-on-surface-variant">No. 12 Wulumuqi Middle Road, Jing'an District, Shanghai</p>
+<button class="mt-6 bg-primary text-white px-8 py-3 rounded-full font-bold">Open in Maps</button>
+</div>
+</div>
+<!-- Simulated Map Texture -->
+<div class="w-full h-full opacity-20" data-location="Shanghai, Huashan Hospital"></div>
+</div>
+</section>
+</div>
+<!-- Sticky Sidebar (Consultation Form) -->
+<aside class="md:col-span-4 mt-12 md:mt-0">
+<div class="sticky top-28 bg-white p-8 rounded-[32px] shadow-xl border border-outline-variant/20">
+<div class="flex items-center gap-3 mb-6">
+<span class="w-12 h-12 bg-primary-container/10 rounded-full flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">event_note</span>
+</span>
+<div>
+<h3 class="font-headline-md text-headline-md text-primary leading-tight">Book Consultation</h3>
+<p class="text-xs text-on-surface-variant">Average response: 2 hours</p>
+</div>
+</div>
+<form class="space-y-4">
+<div>
+<label class="block text-label-md text-on-surface-variant mb-1 ml-1">Full Name</label>
+<input class="w-full h-[56px] px-4 rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary transition-all" placeholder="Your Name" type="text">
+</div>
+<div>
+<label class="block text-label-md text-on-surface-variant mb-1 ml-1">Phone (WhatsApp)</label>
+<input class="w-full h-[56px] px-4 rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary transition-all" placeholder="+880 1XXX-XXXXXX" type="tel">
+</div>
+<div>
+<label class="block text-label-md text-on-surface-variant mb-1 ml-1">Select Specialty</label>
+<select class="w-full h-[56px] px-4 rounded-xl bg-surface-container-low border-none focus:ring-2 focus:ring-primary transition-all">
+<option>Neurology</option>
+<option>Neurosurgery</option>
+<option>Dermatology</option>
+<option>General Checkup</option>
+</select>
+</div>
+<div class="pt-4">
+<button class="w-full bg-secondary text-white h-[56px] rounded-full font-bold text-lg hover:bg-secondary/90 transition-all shadow-lg active:scale-95" type="submit">
+                                Urgent Consultation
+                            </button>
+</div>
+</form>
+<div class="mt-8 pt-8 border-t border-outline-variant/30">
+<div class="flex items-center gap-4 mb-4">
+<span class="material-symbols-outlined text-green-600">verified_user</span>
+<span class="text-sm text-on-surface-variant">Verified Partner Hospital</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary">support_agent</span>
+<span class="text-sm text-on-surface-variant">SinoMedics Premium Concierge Support</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Floating WhatsApp Button -->
+<a class="fixed bottom-8 right-8 w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center text-white shadow-2xl hover:scale-110 active:scale-95 transition-all z-40 group animate-bounce" href="#">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: &quot;FILL&quot; 1;">chat</span>
+<span class="absolute right-20 bg-white text-on-surface px-4 py-2 rounded-xl text-sm font-bold shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">Chat with an Expert</span>
+</a>
+<!-- Footer -->
+<footer class="mt-section_gap_desktop bg-primary-container text-on-primary-container rounded-t-[32px]">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-grid_gutter px-container_padding py-section_gap_mobile max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-md text-headline-md text-surface-bright mb-6">SinoMedics</div>
+<p class="text-on-primary-container/80 text-body-md">Connecting Bangladeshi patients with China's world-leading healthcare excellence. Accurate. Reliable. Compassionate.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed-dim">Headquarters</h4>
+<p class="text-on-primary-container/80 text-sm">Dhaka Office: House 12, Road 5, Dhanmondi</p>
+<p class="text-on-primary-container/80 text-sm">Shanghai Office: 202 Huashan Rd, Jing'an</p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed-dim">Quick Links</h4>
+<a class="text-on-primary-container/80 hover:text-white hover:underline transition-all" href="#">About Us</a>
+<a class="text-on-primary-container/80 hover:text-white hover:underline transition-all" href="#">Medical Services</a>
+<a class="text-on-primary-container/80 hover:text-white hover:underline transition-all" href="#">Partner Hospitals</a>
+<a class="text-on-primary-container/80 hover:text-white hover:underline transition-all" href="#">Success Stories</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md uppercase tracking-widest text-secondary-fixed-dim">Accreditations</h4>
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white/50">verified</span>
+</div>
+<div class="w-12 h-12 bg-white/10 rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-white/50">health_and_safety</span>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-container_padding py-8 border-t border-white/10 text-center text-on-primary-container/60 text-sm">
+            © 2024 SinoMedics Limited. All rights reserved.
+        </div>
+</footer>
+<script>
+        // Simple scroll spy or interaction logic
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md');
+                header.classList.remove('border-b-transparent');
+            } else {
+                header.classList.remove('shadow-md');
+            }
+        });
+
+        // Form submission micro-interaction
+        document.querySelector('form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = 'Requesting...';
+            btn.classList.add('opacity-80');
+            
+            setTimeout(() => {
+                btn.innerText = 'Sent Successfully!';
+                btn.classList.remove('bg-secondary');
+                btn.classList.add('bg-green-600');
+                
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.add('bg-secondary');
+                    btn.classList.remove('bg-green-600', 'opacity-80');
+                }, 2000);
+            }, 1500);
+        });
+    </script>
+
+
+
+
+</body></html>
